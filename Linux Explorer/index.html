@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Linux Explorer · ShadowByte</title><link rel="icon" href="mark.svg"><link rel="stylesheet" href="flow.css">
+<header><button id="menu" aria-label="Toggle library">☰</button><img src="mark.svg" width="34" alt=""><strong>Linux <em>Explorer</em></strong><span class="divider"></span><a href="https://github.com/5H4D0WBY73" target="_blank" rel="noopener" title="ShadowByte on GitHub">ShadowByte ↗</a><i></i><a class="yt" target="_blank" rel="noopener" href="https://www.youtube.com/@5h4d0wby73"><b>▶</b> YouTube ↗</a><button id="gloss">Concept cards</button></header>
+<div class="grid"><aside><input type="search" placeholder="Search flows…" aria-label="Search flows"><nav></nav><a href="library.html">More walkthroughs ↗</a><button id="upload">＋ Import strace</button><input id="file" hidden type="file" accept=".txt,.log,.trace"><small>Local files stay in your browser.</small></aside>
+<main><div class="top"><div><small id="group"></small><h1></h1></div><i></i><button hidden id="watch">Stop following</button><button id="share">Copy step link</button></div>
+<div class="split"><article><section><div class="bar"><div class="switch"><button id="lanes">Flow</button><button id="seq">Sequence</button></div><i></i><button id="primer">◇ Concept primer</button></div>
+<div id="canvas"></div>
+<div class="controls"><button title="Reset" id="reset">↺</button><button title="Previous" id="prev">◀</button><button title="Play" id="play">▶</button><button title="Next" id="next">▶</button><input type="range" min="0" aria-label="Step"><output></output><select id="speed" aria-label="Playback speed"><option value=".5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option></select></div></section>
+<section class="explain"><div class="bar"><small id="counter"></small><i></i><div class="switch"><button id="simple">Simple</button><button id="deep">Deep internals</button></div></div><div id="story"></div></section></article>
+<section class="inspect"><div class="bar"><strong>Inspector</strong><i></i><small id="status"></small></div><div id="tabs"><button>strace</button><button>Memory & fd</button><button>Kernel & CPU</button></div><div id="panel"></div></section></div>
+<div id="cards"></div></main></div>
+<dialog><button id="close" aria-label="Close">×</button><div id="inside"></div></dialog>
+<script src="flows.js"></script><script src="explore.js"></script></html>

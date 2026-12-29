@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Linux Explorer · ShadowByte</title><meta name="description" content="Step through Linux file operations, processes, memory and containers with animated system diagrams."><link href="style.css" rel="stylesheet"><link rel="icon" href="mark.svg"></head>
+<body>
+<header><div class="brand"><button id="menu" aria-label="Toggle topics" title="Toggle topics"></button><img src="mark.svg" width="35" height="35" alt=""><a href="index.html">← Explorer</a></div>
+<div class="social"><a href="https://github.com/5H4D0WBY73" target="_blank" rel="noopener noreferrer" title="ShadowByte on GitHub">ShadowByte ↗</a><a href="https://www.youtube.com/@5h4d0wby73" target="_blank" rel="noopener noreferrer"><svg width="21" height="16" viewBox="0 0 21 16" aria-hidden="true"><rect x="0" y="1" width="21" height="14" rx="4" fill="#ff3649"/><path d="M8 5v6l6-3z" fill="white"/></svg>YouTube ↗</a></div><div class="row"><button id="lang" title="Switch explanation language">English</button><button id="keys" aria-label="Keyboard shortcuts" title="Keyboard shortcuts"></button><button id="info" aria-label="About Linux Explorer" title="About"></button></div></header>
+<div id="layout">
+<aside><div class="search"><input id="find" type="search" aria-label="Search topics" placeholder="Search topics"><kbd>/</kbd></div><nav></nav><small class="credit">Built by <a href="https://github.com/5H4D0WBY73" target="_blank" rel="noopener noreferrer" title="ShadowByte on GitHub">ShadowByte ↗</a></small></aside>
+<main>
+<div class="title"><div><small id="category"></small><h1></h1></div><code id="cmd"></code></div>
+<div class="stage">
+<div class="viewer">
+<div class="toolbar row"><div class="switch row"><button id="diagram">Diagram</button><button id="sequence">Sequence</button></div><button id="share">Copy step link</button><button id="expand" title="Focus mode" aria-label="Toggle focus mode"></button></div>
+<div id="scene"></div>
+<div class="transport"><div class="row"><button id="reset" title="Restart" aria-label="Restart"></button><button id="prev" title="Previous step" aria-label="Previous step"></button><button id="play" aria-label="Play"></button><button id="next" title="Next step" aria-label="Next step"></button></div><input id="progress" aria-label="Step" type="range" min="0" value="0"><output id="count"></output><select id="speed" aria-label="Playback speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></div>
+</div>
+<section id="details"></section>
+</div>
+<section class="events"><div class="row heading"><h2>Execution trace</h2><small>Simulated</small></div><div class="scroll"><table><thead><tr><th>Step</th><th>Source</th><th>Destination</th><th>Operation</th><th>Result</th></tr></thead><tbody></tbody></table></div></section>
+</main></div>
+<dialog><button id="close" aria-label="Close">×</button><div id="content"></div></dialog>
+<script src="topics.js"></script><script src="app.js"></script></body></html>
